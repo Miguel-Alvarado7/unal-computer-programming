@@ -8,17 +8,17 @@ El trabajo del curso se centró en resolver problemas mediante algoritmos en Pyt
 
 ## Ejercicios del curso
 
-| Números | Carpeta | Contenido |
+| Números | Tema | Aprendizajes |
 | --- | --- | --- |
-| 01–04 | [Granja](ejercicios/granja/) | Producción de leche, huevos y cálculo de cercados |
-| 05–13 | [Numéricos](ejercicios/numericos/) | Potencias, divisibilidad, primos, derivadas y Fibonacci |
-| 14–18 | [Geometría](ejercicios/geometria/) | Rectas, áreas y polígonos |
-| 19–21 | [Varios](ejercicios/varios/) | Árboles, intereses y organización de fichas |
-| 23–34 | [Arreglos](ejercicios/arreglos/) | Estadística, ordenamiento, conversiones binarias, MCD y MCM |
-| 35–41 | [Conjuntos](ejercicios/conjuntos/35_41_operaciones.py) | Operaciones reunidas en un solo programa |
-| 43 | [Polinomios](ejercicios/polinomios/) | Plantilla pendiente |
-| 51–57 | [Matrices](ejercicios/matrices/) | Multiplicación, sumas por fila y columna, matrices mágicas |
-| 71–78 | [Cadenas](ejercicios/cadenas/) | Búsqueda, inversión, palíndromos y corrimientos circulares |
+| 01–04 | [Granja](ejercicios/granja/) | Uso de variables y fórmulas en problemas cotidianos |
+| 05–13 | [Numéricos](ejercicios/numericos/) | Uso de ciclos y condicionales para comprobar propiedades numéricas |
+| 14–18 | [Geometría](ejercicios/geometria/) | Interpretación de ecuaciones y fórmulas geométricas |
+| 19–21 | [Varios](ejercicios/varios/) | Recursión y casos base |
+| 23–34 | [Arreglos](ejercicios/arreglos/) | Recorrido y ordenamiento de listas |
+| 35–41 | [Conjuntos](ejercicios/conjuntos/35_41_operaciones.py) | Pertenencia y operaciones entre conjuntos |
+| 43 | [Polinomios](ejercicios/polinomios/) | [Representación con coeficientes y exponentes](ejemplos/matematicas/leer_polinomios.py) |
+| 51–57 | [Matrices](ejercicios/matrices/) | Recorrido de filas y columnas con ciclos anidados |
+| 71–78 | [Cadenas](ejercicios/cadenas/) | Búsqueda de patrones y manejo de posiciones en un texto |
 
 Se conserva la numeración original. El ejercicio 17 solo contiene el planteamiento,
 el 43 es una plantilla y los archivos 56 y 57 están vacíos. Los números que faltan
