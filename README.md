@@ -34,4 +34,10 @@ en el índice no tienen archivo en el repositorio.
 
 ## Reorganización del repositorio
 
-Después del curso, refactoricé la estructura del repositorio con ayuda de inteligencia artificial (IA). Separé los ejemplos de clase de los ejercicios, agrupé los archivos por tema y unifiqué sus nombres. Conservé la numeración original de los ejercicios y el contenido de los programas, incluidos los trabajos incompletos.
+## Contexto académico
+
+desarrollado durante el segundo semestre de 2023
+para la asignatura Programación de computadores de la
+Universidad Nacional de Colombia, sede Bogotá.
+
+Desarrollado durante el primer semestre de 2023 para la asignatura Programación de computadores, en diciembre de 2026 refactoricé la estructura del repositorio con ayuda de inteligencia artificial (IA). Separé los ejemplos de clase de los ejercicios, agrupé los archivos por tema y unifiqué sus nombres. Conservé la numeración original de los ejercicios y el contenido de los programas, incluidos los trabajos incompletos.
